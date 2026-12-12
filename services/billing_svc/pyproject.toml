@@ -1,0 +1,6 @@
+[project]
+name = "billing-svc"
+version = "2.6.0"
+description = "Invoices confirmed bookings"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.110", "sqlalchemy>=2.0", "kafka-python>=2.0", "tidekit>=2.3,<3"]

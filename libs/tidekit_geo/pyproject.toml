@@ -1,0 +1,6 @@
+[project]
+name = "tidekit-geo"
+version = "1.4.1"
+description = "Port, zone and distance helpers built on tidekit"
+requires-python = ">=3.11"
+dependencies = ["tidekit>=2.3,<3"]

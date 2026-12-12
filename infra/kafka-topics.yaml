@@ -1,0 +1,13 @@
+# Topics provisioned on the shared cluster.
+topics:
+  - name: rates.updated
+    partitions: 6
+  - name: booking.confirmed
+    partitions: 12
+  - name: invoice.issued
+    partitions: 6
+  - name: shipment.scanned
+    partitions: 24
+  - name: audit.legacy
+    partitions: 1
+    # Retained for compliance replay only.

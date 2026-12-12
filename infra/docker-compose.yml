@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: local-only
+  redis:
+    image: redis:7
+  kafka:
+    image: bitnami/kafka:3.7
+  rates-svc:
+    build: ../services/rates_svc
+    environment:
+      RATES_REDIS_URL: redis://redis:6379/0
+      KAFKA_BOOTSTRAP: kafka:9092
+  quote-svc:
+    build: ../services/quote_svc
+    environment:
+      RATES_SERVICE_URL: http://rates-svc:8000
+      KAFKA_BOOTSTRAP: kafka:9092
+  booking-svc:
+    build: ../services/booking_svc
+    environment:
+      QUOTE_SERVICE_URL: http://quote-svc:8000
+      KAFKA_BOOTSTRAP: kafka:9092
+  billing-svc:
+    build: ../services/billing_svc
+  tracking-svc:
+    build: ../services/tracking_svc
+  notify-svc:
+    build: ../services/notify_svc

@@ -1,0 +1,6 @@
+[project]
+name = "tidekit"
+version = "2.3.0"
+description = "Tidewater core SDK: money, ids, event envelopes and config helpers"
+requires-python = ">=3.11"
+dependencies = []

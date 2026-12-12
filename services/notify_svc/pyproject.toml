@@ -1,0 +1,6 @@
+[project]
+name = "notify-svc"
+version = "1.2.0"
+description = "Customer e-mail notifications"
+requires-python = ">=3.11"
+dependencies = ["kafka-python>=2.0", "tidekit>=2.3,<3"]

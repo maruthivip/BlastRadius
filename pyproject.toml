@@ -1,0 +1,13 @@
+[tool.pytest.ini_options]
+pythonpath = [
+  "libs/tidekit", "libs/tidekit_geo",
+  "services/rates_svc", "services/quote_svc", "services/booking_svc", "services/billing_svc",
+  "services/tracking_svc", "services/notify_svc",
+  "jobs/reconciler", "jobs/reporting", "tools/loadgen",
+]
+testpaths = ["services", "jobs"]
+
+[tool.mypy]
+mypy_path = "libs/tidekit:libs/tidekit_geo:services/rates_svc:services/quote_svc:services/booking_svc:services/billing_svc:services/tracking_svc:services/notify_svc:jobs/reconciler:jobs/reporting:tools/loadgen"
+ignore_missing_imports = true
+explicit_package_bases = true
