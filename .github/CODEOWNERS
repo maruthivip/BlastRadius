@@ -1,0 +1,11 @@
+/libs/tidekit/          @tidewater/platform-core
+/libs/tidekit_geo/      @tidewater/geo
+/services/rates_svc/    @tidewater/pricing-data
+/services/quote_svc/    @tidewater/pricing
+/services/booking_svc/  @tidewater/bookings
+/services/billing_svc/  @tidewater/finance-eng
+/services/tracking_svc/ @tidewater/visibility
+/services/notify_svc/   @tidewater/comms
+/jobs/reconciler/       @tidewater/finance-eng
+/jobs/reporting/        @tidewater/insights
+/tools/loadgen/         @tidewater/platform-qa
