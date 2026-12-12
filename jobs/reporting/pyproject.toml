@@ -1,0 +1,6 @@
+[project]
+name = "reporting"
+version = "2.0.0"
+description = "Finance and lane performance reports"
+requires-python = ">=3.11"
+dependencies = ["tidekit>=2.3,<3"]
